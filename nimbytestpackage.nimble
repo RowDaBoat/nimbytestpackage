@@ -19,3 +19,6 @@ requires "https://github.com/treeform/bumpy#dev"
 
 # a nimble package
 requires "chroma"
+
+# a package that is not in nimble
+requires "https://github.com/treeform/nimby.git"
