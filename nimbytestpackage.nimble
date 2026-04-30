@@ -19,3 +19,6 @@ requires "https://github.com/treeform/bumpy#dev"
 
 # a nimble package
 requires "chroma"
+
+# an ssh+git depenendency
+requires "git@github.com:RowDaBoat/nimbytestdependency.git"
